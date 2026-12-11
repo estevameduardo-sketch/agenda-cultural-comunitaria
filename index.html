@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agenda Cultural Comunitária</title>
+<meta name="description" content="Agenda de teatro e música de um grupo cultural comunitário do Distrito Federal.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="aviso" id="aviso">Versão de demonstração: as atividades da agenda são exemplos.</div>
+
+<section class="equipe" id="equipe" aria-label="Área da equipe">
+  <div class="wrap">
+    <h2>Área da equipe</h2>
+    <p class="sub">Demonstração da planilha que a equipe preenche. Escreva uma linha e veja a agenda mudar logo abaixo. As atividades com data passada não aparecem. O que for digitado fica só neste navegador.</p>
+    <div class="tabela"><table><thead><tr><th>Data</th><th>Hora</th><th>Atividade</th><th>Local</th><th>Valor</th></tr></thead><tbody id="pl"></tbody></table></div>
+    <div class="botoes"><button class="btn azul" id="mais" type="button">+ Nova linha</button><button class="btn claro" id="zera" type="button">Voltar aos exemplos</button></div>
+  </div>
+</section>
+
+<header class="topo">
+  <div class="wrap">
+    <div class="marca"><span>♪</span> GRUPO CULTURAL COMUNITÁRIO</div>
+    <h1>Teatro e música que transformam a comunidade</h1>
+    <p>Grupo cultural de ação social que leva musicalização, contação de histórias e teatro a crianças e jovens do Distrito Federal.</p>
+    <div class="botoes"><a class="btn ouro" href="#agenda-sec">Ver a agenda</a><a class="btn vazado" href="#voluntario">Quero ser voluntário</a></div>
+    <svg class="enfeite" viewBox="0 0 200 160" fill="#fff" aria-hidden="true">
+      <path d="M120 10v78a18 14 0 1 1-8-11V30l60-12v58a18 14 0 1 1-8-11V8z"/>
+      <path d="M20 70c0-22 14-34 40-34s40 12 40 34c0 26-18 48-40 48S20 96 20 70zm22-2a6 6 0 1 0 12 0 6 6 0 1 0-12 0zm24 0a6 6 0 1 0 12 0 6 6 0 1 0-12 0zm-20 22c8 10 20 10 28 0z" fill-rule="evenodd"/>
+    </svg>
+  </div>
+</header>
+<svg class="onda" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40V18C240 0 480 0 720 14s480 26 720 6v20z" fill="#fbf7f2"/></svg>
+
+<main>
+  <section id="agenda-sec">
+    <div class="wrap">
+      <h2>Próximas atividades</h2>
+      <p class="sub">Ensaios, apresentações e eventos do grupo. A agenda é atualizada pela própria equipe.</p>
+      <ul class="agenda" id="agenda"></ul>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>O que fazemos</h2>
+      <p class="sub">Atividades culturais para crianças e jovens, conduzidas por voluntários.</p>
+      <div class="grade duas">
+        <article class="cartao musica"><div class="icone">🎵</div><h3>Musicalização</h3><p>Rodas de música com violão, percussão e canto. As crianças também aprendem a fazer música com o próprio corpo, na percussão corporal.</p></article>
+        <article class="cartao"><div class="icone">🎭</div><h3>Contação de histórias e teatro</h3><p>Voluntários contam uma história e, junto com as crianças e os jovens, transformam a história em uma encenação.</p></article>
+        <article class="cartao"><div class="icone">⭐</div><h3>Show de talentos</h3><p>Bandas e apresentações preparadas em ensaios ao longo do ano, abertas às famílias da comunidade.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Outros serviços do projeto</h2>
+      <p class="sub">Além da cultura, o projeto social leva atendimento gratuito às comunidades.</p>
+      <div class="grade">
+        <article class="cartao"><div class="icone">🦷</div><h3>Atendimento odontológico</h3></article>
+        <article class="cartao"><div class="icone">✂️</div><h3>Corte de cabelo</h3></article>
+        <article class="cartao"><div class="icone">⚖️</div><h3>Orientação jurídica</h3></article>
+        <article class="cartao"><div class="icone">🥪</div><h3>Lanche para as crianças</h3></article>
+        <article class="cartao"><div class="icone">🧺</div><h3>Cestas básicas</h3><p>Entregues gratuitamente. O projeto nunca cobra taxa ou Pix.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voluntario">
+    <div class="wrap">
+      <div class="chamada">
+        <div>
+          <h2>Seja voluntário</h2>
+          <p>Toca um instrumento, gosta de teatro ou de cuidar de crianças? Venha fazer parte da equipe.</p>
+          <ul><li>Confira na agenda os dias em que você pode ajudar.</li><li>Se não puder ir, avise a coordenação com antecedência.</li><li>Uma tarde por mês já faz diferença.</li></ul>
+        </div>
+        <a class="btn ouro" href="#local">Como participar</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="local">
+    <div class="wrap local">
+      <div>
+        <h2>Onde estamos</h2>
+        <p class="endereco">Taguatinga – Distrito Federal</p>
+        <p>Procure a coordenação do grupo cultural no local das atividades.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Grupo cultural comunitário · Taguatinga/DF<br>
+    Página desenvolvida no Projeto de Extensão I do CST em DevOps. <a href="#equipe">Área da equipe (demonstração)</a>
+  </div>
+</footer>
+<script src="agenda.js"></script>
+</body>
+</html>

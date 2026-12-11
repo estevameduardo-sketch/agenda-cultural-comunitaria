@@ -21,8 +21,8 @@ A equipe **não precisa programar**: a agenda é lida de uma planilha do Google 
 Atividades com data passada saem da agenda sozinhas.
 
 ## Como ver a demonstração
-- Página: abra `index.html` (ou o endereço do GitHub Pages, quando publicado).
-- Área da equipe: abra `index.html#equipe`. Preencha uma linha da planilha e a agenda muda na hora.
+- Página publicada: https://estevameduardo-sketch.github.io/agenda-cultural-comunitaria/
+- Área da equipe: https://estevameduardo-sketch.github.io/agenda-cultural-comunitaria/#equipe (role até o topo da página). Preencha uma linha da planilha e a agenda muda na hora.
   Os dados digitados ficam só no navegador de quem testa.
 
 ## Como ligar à planilha real
